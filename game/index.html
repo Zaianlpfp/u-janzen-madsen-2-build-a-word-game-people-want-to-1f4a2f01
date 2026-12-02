@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snake Spell — a word game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🐍 SNAKE SPELL</h1>
+    <p class="tag">Steer the snake. Eat the letters in order. Spell the word before time runs out.</p>
+  </header>
+  <div class="hud">
+    <div class="hud-box"><span class="label">WORD <b id="word-num">1/5</b></span><span id="word-display" class="word">_ _ _ _ _</span></div>
+    <div class="hud-box"><span class="label">SCORE</span><span id="score" class="num">0</span></div>
+    <div class="hud-box"><span class="label">LIVES</span><span id="lives" class="num">♥♥♥</span></div>
+    <div class="hud-box"><span class="label">TIME</span><span id="time" class="num">30</span></div>
+  </div>
+  <div class="timerbar"><div id="timer-fill"></div></div>
+  <div class="stage">
+    <canvas id="game" width="640" height="480"></canvas>
+    <div id="overlay" class="overlay"></div>
+  </div>
+  <div class="controls">
+    <div class="dpad">
+      <span></span><button id="btn-up" class="dpad-btn" data-dir="up">▲</button><span></span>
+      <button id="btn-left" class="dpad-btn" data-dir="left">◀</button><span></span><button id="btn-right" class="dpad-btn" data-dir="right">▶</button>
+      <span></span><button id="btn-down" class="dpad-btn" data-dir="down">▼</button><span></span>
+    </div>
+    <div class="ctl-row">
+      <button id="btn-pause" class="ctl">⏸ Pause</button>
+      <button id="btn-restart" class="ctl">↻ Restart</button>
+    </div>
+  </div>
+  <p class="rules">How to play: the golden letter is the NEXT letter of the target word. Eat letters in order to fill the word. A wrong letter costs a life. Walls and your own tail cost a life too. Spell 5 words to become the Word Master. Keys: arrows / WASD to steer, Space to pause, R to restart.</p>
+  <p class="foot">Snake Spell — an original word game. No network, no setup, just play.</p>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
